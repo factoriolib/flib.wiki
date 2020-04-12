@@ -1,1 +1,1 @@
-Welcome to the Factorio-Lualib wiki!
+Welcome to the Factorio Library! This project is being made with the goal of creating one standard library that 
